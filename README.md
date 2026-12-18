@@ -5,8 +5,8 @@
 
 ## 🛠 Tech Stack
 
-- **Language**: Java · Python
-- **Backend**: Spring Boot · FastAPI
+- **Language**: Java
+- **Backend**: Spring Boot
 - **DB**: MySQL · PostgreSQL · Redis
 - **Infra**: AWS · Docker · GitHub Actions
 

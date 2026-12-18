@@ -5,13 +5,10 @@
 
 ## 🛠 Tech Stack
 
-| 분야 | 기술 |
-|---|---|
-| Language | Java 21 · Python 3.12 · TypeScript |
-| Backend | Spring Boot 3 · Spring Security · JPA · Flyway · FastAPI · SQLAlchemy · Celery |
-| DB | PostgreSQL · MySQL · MongoDB · Redis |
-| Infra | AWS (EC2 · RDS · S3 · CloudWatch · EventBridge · Secrets Manager · IAM) · Docker · nginx · GitHub Actions |
-| AI | OpenAI API (GPT-4o) · SSE 스트리밍 · 음원 분리 / 음 인식 모델 파이프라인 |
+- **Language**: Java · Python
+- **Backend**: Spring Boot · FastAPI
+- **DB**: MySQL · PostgreSQL · Redis
+- **Infra**: AWS · Docker · GitHub Actions
 
 ## 🚀 Projects
 
